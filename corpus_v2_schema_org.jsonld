@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "name": "Omnium Constitutional Corpus v2",
+  "description": "Structured constitutional corpus extracted from omnium_constitutional_corpus_v2.pdf containing 10212 pages and 20976923 characters.",
+  "version": "2.0",
+  "dateModified": "2026-11-29",
+  "encodingFormat": "application/jsonl",
+  "variableMeasured": [
+    "source",
+    "page",
+    "text"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "omnium_constitutional_corpus_v2.pdf",
+      "encodingFormat": "application/pdf",
+      "contentSize": "41289047 B"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "omnium_constitutional_corpus_v2.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "contentSize": "23140551 B"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "omnium_constitutional_corpus_v2.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "contentSize": "9000820 B"
+    }
+  ]
+}
